@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/food-recipes/static/css/main.2ac59f0e.css",
-    "main.js": "/food-recipes/static/js/main.f3533c13.js",
-    "static/js/488.5314d56d.chunk.js": "/food-recipes/static/js/488.5314d56d.chunk.js",
-    "index.html": "/food-recipes/index.html",
-    "main.2ac59f0e.css.map": "/food-recipes/static/css/main.2ac59f0e.css.map",
-    "main.f3533c13.js.map": "/food-recipes/static/js/main.f3533c13.js.map",
-    "488.5314d56d.chunk.js.map": "/food-recipes/static/js/488.5314d56d.chunk.js.map"
+    "main.css": "/food-receipes/static/css/main.2ac59f0e.css",
+    "main.js": "/food-receipes/static/js/main.26cd416b.js",
+    "static/js/488.5314d56d.chunk.js": "/food-receipes/static/js/488.5314d56d.chunk.js",
+    "index.html": "/food-receipes/index.html",
+    "main.2ac59f0e.css.map": "/food-receipes/static/css/main.2ac59f0e.css.map",
+    "main.26cd416b.js.map": "/food-receipes/static/js/main.26cd416b.js.map",
+    "488.5314d56d.chunk.js.map": "/food-receipes/static/js/488.5314d56d.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.2ac59f0e.css",
-    "static/js/main.f3533c13.js"
+    "static/js/main.26cd416b.js"
   ]
 }
